@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUSAT RENTAL LAPTOP MEDAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <h1>PUSAT RENTAL LAPTOP MEDAN</h1>
+            <p>SOLUSI SEWA LAPTOP TERBAIK UNTUK ANDA</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="artikel.html">Artikel</a></li>
+
+                <!-- 🔹 Submenu kontak -->
+                <li class="has-submenu">
+                    <a href="#" id="kontakBtn">Kontak</a>
+                    <ul class="submenu" id="submenuKontak">
+                        <li><a href="hub-kami.html">Hub Kami</a></li>
+                        <li><a href="tentang-Kami.html">Tentang Kami</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <main>
+            <article>
+                <h2>Sewa Laptop Harian dan Bulanan</h2>
+                <img src="Images/Sewalaptop.jpg" alt="Laptop untuk Disewa">
+                <p>
+                    Kami menyediakan layanan rental laptop dengan durasi fleksibel, mulai dari harian, mingguan, hingga bulanan.
+                    Cocok untuk kebutuhan kantor, event, ujian online, maupun proyek jangka pendek.
+                    Laptop kami selalu dalam kondisi prima, lengkap dengan software terbaru.
+                </p>
+                <a href="baca-selengkapnya.html" class="btn">Baca Selengkapnya</a>
+            </article>
+
+            <article>
+                <h2>Paket Sewa Laptop untuk Perusahaan</h2>
+                <img src="Images/PaketSewalaptop.jpg" alt="Paket Sewa Laptop">
+                <p>
+                    Kami juga menawarkan paket sewa laptop untuk perusahaan dengan harga terjangkau dan layanan antar-jemput gratis
+                    di wilayah Medan. Semua perangkat dijamin performanya cepat dan siap digunakan kapan pun.
+                    Setiap laptop yang kami sediakan telah melalui proses pemeriksaan ketat untuk memastikan performa dan kestabilannya.
+                    Kami menyediakan berbagai pilihan spesifikasi laptop sesuai kebutuhan perusahaan, mulai dari laptop kantoran standar
+                    hingga laptop performa tinggi untuk desain grafis dan pemrograman.
+                </p>
+                <a href="baca-selengkapnya-perusahaan.html" class="btn">Baca Selengkapnya</a>
+            </article>
+
+            <article>
+                <h2>Layanan Sewa & Teknisi Laptop</h2>
+                <img src="Images/Teknisilaptop.jpg" alt="Sewa Laptop untuk Event Medan">
+                <p>
+                    Pusat Rental Laptop Medan juga menyediakan layanan penyewaan laptop khusus untuk acara besar seperti seminar, pelatihan,
+                    workshop, konferensi, dan kegiatan akademik lainnya. Dengan dukungan tim profesional, kami siap membantu Anda menyiapkan
+                    perangkat terbaik sesuai kebutuhan event. Kami menyediakan berbagai tipe laptop dengan performa tinggi yang cocok untuk presentasi 
+                    multimedia, administrasi peserta, maupun kebutuhan teknis lainnya. Setiap unit telah melalui pemeriksaan sebelum digunakan untuk memastikan 
+                    keandalan selama acara berlangsung.
+                </p>
+                <a href="layanan.html" class="btn">Baca Selengkapnya</a>
+            </article>
+
+            <!-- 🔹 Tempat menampilkan konten Hub Kami / Tentang Kami -->
+            <div id="kontenTambahan" style="display:none; margin-top:20px;"></div>
+        </main>
+
+        <aside>
+            <h3>Berita Terbaru</h3>
+            <ul>
+                <li><a href="#">Tips Merawat Laptop Agar Awet</a></li>
+                <li><a href="#">Perbandingan Laptop Intel dan AMD</a></li>
+                <li><a href="#">Promo Sewa Laptop Akhir Tahun</a></li>
+            </ul>
+
+            <h3>Berita Terpopuler</h3>
+            <ul>
+                <li><a href="#">10 Cara Merawat Laptop Agar Tahan Lama</a></li>
+                <li><a href="#">Cara Memilih Laptop untuk Desain Grafis</a></li>
+                <li><a href="#">Laptop Terbaik untuk Mahasiswa 2025</a></li>
+                <li><a href="#">Keuntungan Menyewa Laptop Dibanding Membeli</a></li>
+                <li><a href="#">Tips Mengatasi Laptop Lemot Saat Bekerja</a></li>
+            </ul>
+        </aside>
+
+        <footer>
+            <div id="column">
+                <h2>Layanan Kami</h2>
+                <p>Sewa Laptop Harian & Bulanan</p>
+                <p>Perawatan dan Instalasi Software</p>
+                <p>Layanan Antar Jemput Gratis</p>
+            </div>
+
+            <div id="column">
+                <h2>Jam Operasional</h2>
+                <p>Senin - Jumat : 08.00 - 17.00</p>
+                <p>Sabtu : 09.00 - 14.00</p>
+                <p>Minggu : Tutup</p>
+            </div>
+
+            <div id="column">
+                <h2>Kontak Kami</h2>
+                <p>Jl. Gatot Subroto No. 123, Medan</p>
+                <p>Email: info@rentallaptopmedan.com</p>
+                <p>Telp: 0812-3456-7890</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- 🔹 Script submenu klik -->
+    <script>
+    const kontakBtn = document.getElementById("kontakBtn");
+    const submenuKontak = document.getElementById("submenuKontak");
+    const kontenTambahan = document.getElementById("kontenTambahan");
+
+    // klik kontak untuk toggle submenu
+    kontakBtn.addEventListener("click", function(e) {
+        e.preventDefault();
+        submenuKontak.classList.toggle("show");
+    });
+
+    // klik di luar submenu untuk menutup
+    document.addEventListener("click", function(e) {
+        if (!submenuKontak.contains(e.target) && e.target !== kontakBtn) {
+            submenuKontak.classList.remove("show");
+        }
+    });
+
+    // konten "Hub Kami"
+    document.getElementById("hubKami").addEventListener("click", function(e) {
+        e.preventDefault();
+        submenuKontak.classList.remove("show");
+        kontenTambahan.style.display = "block";
+        kontenTambahan.innerHTML = `
+            <h2>Hub Kami</h2>
+            <p>Anda dapat menghubungi kami melalui:</p>
+            <ul>
+                <li>Email: info@rentallaptopmedan.com</li>
+                <li>Telepon: 0812-3456-7890</li>
+            </ul>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3982.4475092180923!2d98.656278!3d3.595195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x303131cc2e3f8f6f%3A0xf0b2e405ac982e2a!2sMedan!5e0!3m2!1sid!2sid!4v1698234567890!5m2!1sid!2sid" 
+                width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        `;
+    });
+
+    // konten "Tentang Kami"
+    document.getElementById("tentangKami").addEventListener("click", function(e) {
+        e.preventDefault();
+        submenuKontak.classList.remove("show");
+        kontenTambahan.style.display = "block";
+        kontenTambahan.innerHTML = `
+            <h2>Tentang Kami</h2>
+            <p>Pusat Rental Laptop Medan adalah penyedia layanan sewa laptop profesional 
+            untuk kebutuhan bisnis, event, dan pendidikan. Kami berkomitmen memberikan 
+            perangkat terbaik dengan dukungan teknisi berpengalaman.</p>
+        `;
+    });
+    </script>
+</body>
+</html>

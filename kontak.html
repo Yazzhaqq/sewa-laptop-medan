@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak | PUSAT RENTAL LAPTOP MEDAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <h1>PUSAT RENTAL LAPTOP MEDAN</h1>
+            <p>Layanan Sewa & Teknisi Laptop Terpercaya di Medan</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="artikel.html">Artikel</a></li>
+                <li class="submenu-parent">
+                    <a href="#">Kontak</a>
+                    <ul class="submenu">
+                        <li><a href="hub-kami.html">Hub Kami</a></li>
+                        <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <main>
+            <article>
+                <h2>Kontak</h2>
+                <p>
+                    Untuk informasi lebih lanjut mengenai layanan dan penawaran sewa laptop kami,
+                    silakan menghubungi tim kami melalui kontak yang tersedia.
+                </p>
+
+                <p>
+                    Kami melayani pelanggan di seluruh Medan dengan pelayanan cepat, profesional, 
+                    dan harga yang bersahabat.
+                </p>
+
+                <h3>Informasi Kontak</h3>
+                <p>
+                    📍 <strong>Alamat:</strong> Jl. Gajah Mada No. 21, Medan<br>
+                    📞 <strong>Telepon:</strong> 0812-3456-7890<br>
+                    ✉️ <strong>Email:</strong> info@rentallaptopmedan.com
+                </p>
+            </article>
+        </main>
+
+        <footer>
+            <div id="column">
+                <h2>Tentang Kami</h2>
+                <p>Pusat Rental Laptop Medan menyediakan layanan sewa laptop dan perlengkapan IT terbaik di Medan.</p>
+            </div>
+            <div id="column">
+                <h2>Layanan</h2>
+                <ul>
+                    <li><a href="#">Sewa Laptop</a></li>
+                    <li><a href="#">Instalasi Software</a></li>
+					<li><a href="#">Perbaiki Laptop & PC</a></li>
+                </ul>
+            </div>
+            <div id="column">
+                <h2>Kontak</h2>
+                <p>📞 0812-3456-7890<br>✉️ info@rentallaptopmedan.com</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const kontakMenu = document.querySelector('.menu-kontak');
+        const submenu = kontakMenu.querySelector('.submenu');
+
+        // Klik "Kontak" -> tampil/sembunyikan submenu
+        kontakMenu.addEventListener('click', function (e) {
+            e.preventDefault();
+            submenu.classList.toggle('show');
+        });
+
+        // Klik di luar menu -> tutup submenu
+        document.addEventListener('click', function (e) {
+            if (!kontakMenu.contains(e.target)) {
+                submenu.classList.remove('show');
+            }
+        });
+
+        // Klik link di submenu -> tutup submenu setelah klik
+        submenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', function () {
+                submenu.classList.remove('show');
+            });
+        });
+    });
+    </script>
+</body>
+</html>
